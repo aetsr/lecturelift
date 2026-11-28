@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/icon.png" width="128" alt="LectureLift app icon"></p>
+
 # LectureLift
 
 ![Project status: frozen](https://img.shields.io/badge/status-frozen-lightgrey) [![CI](https://github.com/aetsr/lecturelift/actions/workflows/ci.yml/badge.svg)](https://github.com/aetsr/lecturelift/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
